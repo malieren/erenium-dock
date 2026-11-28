@@ -18,6 +18,8 @@ Windows için ekran kenarında duran, sekmeli program şeridi. Programlarınız�
 - **Sağ tıkla ekleme:** Windows Gezgini'nde exe, kısayol veya klasöre sağ tıklayıp grubu seçin; pencere açılmadan eklenir.
 - **Görünüm ayarları:** Ekran kenarı, ikon boyu, renk, saydamlık, köşe ve çerçeve.
 - **Akıllı katman:** Tam ekran programların önüne geçmez; fareyi ekran kenarına dayayınca öne gelir.
+- **10 dil:** Türkçe, English, 中文, हिन्दी, Español, Français, Português, Русский, Deutsch, 日本語.
+- **Kolay kaldırma:** Ayarlar → 🗑 Erenium Dock'u kaldır; kısayollar ve kayıtlar temizlenir.
 
 ## Kurulum
 
@@ -47,7 +49,7 @@ Erenium Dock, kayıtlı kısayol ve programlarınızı denetler:
 - İnternetten indirilmiş imzasız dosyaları ilk açılışta sorar.
 - Kendi dosyalarının değişip değişmediğini kontrol eder.
 
-Bu denetimler bir antivirüsün yerini tutmaz..
+Bu denetimler bir antivirüsün yerini tutmaz.
 
 ## Gizlilik
 
