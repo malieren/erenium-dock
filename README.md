@@ -47,7 +47,7 @@ Erenium Dock, kayıtlı kısayol ve programlarınızı denetler:
 - İnternetten indirilmiş imzasız dosyaları ilk açılışta sorar.
 - Kendi dosyalarının değişip değişmediğini kontrol eder.
 
-Bu denetimler bir antivirüsün yerini tutmaz.
+Bu denetimler bir antivirüsün yerini tutmaz..
 
 ## Gizlilik
 
